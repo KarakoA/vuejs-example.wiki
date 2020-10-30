@@ -1,3 +1,3 @@
 Welcome to the vuejs-example wiki!
 
-1. [https://cli.vuejs.org/guide/creating-a-project.html#using-the-gui](Vue CLI init)
+1. [Vue CLI init](https://cli.vuejs.org/guide/creating-a-project.html#using-the-gui)
